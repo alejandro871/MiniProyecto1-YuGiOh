@@ -22,3 +22,44 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+
+# Compilados de Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Directorios de salida (Maven/Gradle)
+target/
+build/
+out/
+
+# Visual Studio Code
+.vscode/
+.history/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse
+.metadata/
+bin/
+tmp/
+.classpath
+.project
+.settings/
+
+# Archivos del Sistema Operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs y temporales
+*.log
+*.tmp
+*.temp
+
